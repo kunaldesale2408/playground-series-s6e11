@@ -1,0 +1,11 @@
+  fold 0 AUC 0.94592  iters [2697]  n_feat 25
+[time] lgb_raw4 fold 0: 332.6s
+  fold 1 AUC 0.94903  iters [2553]  n_feat 25
+[time] lgb_raw4 fold 1: 337.8s
+  fold 2 AUC 0.95214  iters [2828]  n_feat 25
+[time] lgb_raw4 fold 2: 210.2s
+  fold 3 AUC 0.94763  iters [3322]  n_feat 25
+[time] lgb_raw4 fold 3: 448.4s
+  fold 4 AUC 0.94296  iters [4351]  n_feat 25
+[time] lgb_raw4 fold 4: 488.7s
+[saved] lgb_raw4: CV AUC 0.94745  folds [0.94592, 0.94903, 0.95214, 0.94763, 0.94296]

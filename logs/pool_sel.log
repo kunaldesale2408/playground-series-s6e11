@@ -1,0 +1,48 @@
+loaded 166 members in 191s
+165 members with CV >= 0.94; 134 after dedupe at corr 0.999
+top members: x_gb__gb_bag5 0.95151, x_ga__gb_s0 0.95137, x_gb__gbc_bag3 0.95126, x_gb__gbn_bag5_w512 0.95122, x_gb__gb_ohk 0.95119, x_gb__gbe_bag3 0.95115, x_gb__gbr_bag3 0.95107, x_st__v6_gb_lgb 0.95094
+  + x_gb__gb_bag5                                sub-nested CV 0.95176  (member CV 0.95151)
+  + ext_gpt2_masaya                              sub-nested CV 0.95213  (member CV 0.95003)
+  + x_st__v6_gb_lgb                              sub-nested CV 0.95229  (member CV 0.95094)
+  + x_st__v5_glm                                 sub-nested CV 0.95235  (member CV 0.94993)
+  + x_st__v4_lgb_tuned                           sub-nested CV 0.95239  (member CV 0.95041)
+  + x_ac__realmlp_888d3d                         sub-nested CV 0.95244  (member CV 0.94666)
+  + x_ac__lightgbm_4_leaves_plus_d5bd06          sub-nested CV 0.95250  (member CV 0.94868)
+  + x_gb__gbn_bag5_w512                          sub-nested CV 0.95253  (member CV 0.95122)
+  + x_ac__tabm_15d0d1                            sub-nested CV 0.95255  (member CV 0.94708)
+  + x_qy__digit_cnn_bag3                         sub-nested CV 0.95258  (member CV 0.94974)
+  + x_gb__glm_ohk                                sub-nested CV 0.95261  (member CV 0.94924)
+  + x_gb__lgb_te_l4_s100                         sub-nested CV 0.95263  (member CV 0.94885)
+  + x_st__v6_gb_xgb                              sub-nested CV 0.95264  (member CV 0.95077)
+  + x_gb__lgb_diglead_l2                         sub-nested CV 0.95266  (member CV 0.95020)
+  + x_ga__gb_s0                                  sub-nested CV 0.95268  (member CV 0.95137)
+  + lgb_glmoff4                                  sub-nested CV 0.95268  (member CV 0.95073)
+  + x_ac__xgboost_tuned_41998f                   sub-nested CV 0.95269  (member CV 0.94832)
+  + x_md__own_lgb_enriched_s100                  sub-nested CV 0.95270  (member CV 0.94905)
+  + x_ac__joint_glm,_full_refit_29b838           sub-nested CV 0.95271  (member CV 0.95011)
+  + x_gb__lgb_diglead_l3                         sub-nested CV 0.95271  (member CV 0.95064)
+  + x_gb__realmlp_dig                            sub-nested CV 0.95272  (member CV 0.94853)
+  + x_gb__realmlp_te                             sub-nested CV 0.95272  (member CV 0.94771)
+  + x_gb__glm_te                                 sub-nested CV 0.95273  (member CV 0.94706)
+  + x_gb__lgb_te_l4                              sub-nested CV 0.95273  (member CV 0.94885)
+  + x_md__own_joint_token                        sub-nested CV 0.95273  (member CV 0.95014)
+C=0.03    members=25  nested CV 0.95245  folds [0.95168, 0.95232, 0.95724, 0.95275, 0.9482]
+largest meta weights:
+ext_gpt2_masaya                        0.996
+x_st__v6_gb_xgb                        0.581
+x_st__v6_gb_lgb                        0.492
+x_gb__gb_bag5                          0.470
+x_ga__gb_s0                            0.415
+x_st__v5_glm                          -0.413
+x_gb__lgb_diglead_l2                  -0.402
+x_ac__realmlp_888d3d                  -0.352
+x_ac__lightgbm_4_leaves_plus_d5bd06    0.336
+x_ac__xgboost_tuned_41998f            -0.239
+x_qy__digit_cnn_bag3                   0.214
+x_st__v4_lgb_tuned                     0.204
+lgb_glmoff4                            0.201
+x_gb__lgb_diglead_l3                   0.190
+x_ac__joint_glm,_full_refit_29b838    -0.160
+[saved] pool_sel: CV AUC 0.95245  folds [0.95168, 0.95232, 0.95724, 0.95275, 0.9482]
+submission written: D:\Kaggle\playground-series-s6e11\submissions\pool_sel.csv  (nested CV 0.95245)
+done in 58.6 min

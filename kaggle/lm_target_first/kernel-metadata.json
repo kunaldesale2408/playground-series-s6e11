@@ -1,0 +1,15 @@
+{
+  "id": "kunaldesale2408/s6e11-lm-target-first",
+  "title": "S6E11 LM Target-First",
+  "code_file": "lm_target_first.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": ["playground-series-s6e11"],
+  "kernel_sources": [],
+  "model_sources": []
+}

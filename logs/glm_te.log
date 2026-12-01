@@ -1,0 +1,11 @@
+  fold 0 AUC 0.94886  n_iter 10  n_feat 222
+[time] glm_te fold 0: 25.3s
+  fold 1 AUC 0.95099  n_iter 10  n_feat 222
+[time] glm_te fold 1: 24.2s
+  fold 2 AUC 0.95519  n_iter 10  n_feat 222
+[time] glm_te fold 2: 24.3s
+  fold 3 AUC 0.95050  n_iter 10  n_feat 222
+[time] glm_te fold 3: 26.8s
+  fold 4 AUC 0.94522  n_iter 10  n_feat 222
+[time] glm_te fold 4: 24.8s
+[saved] glm_te: CV AUC 0.95012  folds [0.94886, 0.95099, 0.95519, 0.9505, 0.94522]

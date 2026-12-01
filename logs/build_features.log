@@ -1,0 +1,215 @@
+[time] load: 2.2s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[time] keys: 57.4s
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:160: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og__" + n] = to_logit(mapped).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:162: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["inog__" + c] = keys[c].isin(set(og_keys[c])).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:166: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["snapd__" + c] = np.minimum(np.abs(x - ov[pos - 1]), np.abs(x - ov[pos])).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:162: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["inog__" + c] = keys[c].isin(set(og_keys[c])).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:166: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["snapd__" + c] = np.minimum(np.abs(x - ov[pos - 1]), np.abs(x - ov[pos])).astype(np.float32)
+D:\Kaggle\playground-series-s6e11\src\build_features.py:171: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  base["og_lr_logit"] = original_lr(og_mm.values, og_y, all_mm.values).astype(np.float32)
+keys: 123  cardinalities: {'amount_usd': 14800, 'hours_since_last_txn': 3755, 'distance_from_home_km': 4465, 'account_balance_usd': 49123, 'velocity_score': 674, 'merchant_risk_score': 959, 'amount_usd__ip': 1211, 'amount_usd__x10': 5029, 'amount_usd__tok01': 1207, 'amount_usd__tok0_last': 9956, 'hours_since_last_txn__x10': 506, 'hours_since_last_txn__tok0_last': 3755, 'distance_from_home_km__x10': 547, 'distance_from_home_km__tok0_last': 4465, 'account_balance_usd__ip': 5118, 'account_balance_usd__div10': 1153, 'account_balance_usd__x10': 20435, 'account_balance_usd__p3': 1355, 'account_balance_usd__tok01': 4828, 'account_balance_usd__tok0_last': 4829, 'velocity_score__tok0_last': 674, 'merchant_risk_score__tok0_last': 959, 'age*merchant_category': 768}
+base: (999944, 205) | og-LR logit AUC on train: 0.93464

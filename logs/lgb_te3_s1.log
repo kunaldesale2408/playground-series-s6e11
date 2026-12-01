@@ -1,0 +1,11 @@
+  fold 0 AUC 0.94930  iters [2441]  n_feat 191
+[time] lgb_te3_s1 fold 0: 222.8s
+  fold 1 AUC 0.95092  iters [2213]  n_feat 191
+[time] lgb_te3_s1 fold 1: 201.6s
+  fold 2 AUC 0.95497  iters [2112]  n_feat 191
+[time] lgb_te3_s1 fold 2: 193.2s
+  fold 3 AUC 0.95045  iters [2653]  n_feat 191
+[time] lgb_te3_s1 fold 3: 229.0s
+  fold 4 AUC 0.94526  iters [2434]  n_feat 191
+[time] lgb_te3_s1 fold 4: 205.4s
+[saved] lgb_te3_s1: CV AUC 0.95009  folds [0.9493, 0.95092, 0.95497, 0.95045, 0.94526]

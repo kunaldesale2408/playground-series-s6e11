@@ -1,0 +1,11 @@
+  fold 0 AUC 0.94974  iters [1460]  n_feat 191
+[time] lgb_glmoff4 fold 0: 144.7s
+  fold 1 AUC 0.95138  iters [1028]  n_feat 191
+[time] lgb_glmoff4 fold 1: 107.7s
+  fold 2 AUC 0.95576  iters [888]  n_feat 191
+[time] lgb_glmoff4 fold 2: 104.9s
+  fold 3 AUC 0.95120  iters [1556]  n_feat 191
+[time] lgb_glmoff4 fold 3: 164.1s
+  fold 4 AUC 0.94580  iters [892]  n_feat 191
+[time] lgb_glmoff4 fold 4: 111.5s
+[saved] lgb_glmoff4: CV AUC 0.95073  folds [0.94974, 0.95138, 0.95576, 0.9512, 0.9458]

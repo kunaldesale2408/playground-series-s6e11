@@ -1,0 +1,26 @@
+# Large data and prediction files — not in repo
+data/
+external/
+preds/
+artifacts/base.parquet
+artifacts/keys.npy
+artifacts/tnb_llr.npy
+artifacts/glm/
+artifacts/te/
+catboost_info/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Credentials — never commit
+kaggle.json
+*.token
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

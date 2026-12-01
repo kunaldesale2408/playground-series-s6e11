@@ -1,0 +1,26 @@
+loaded 166 members in 201s
+165 members with CV >= 0.94; 134 after dedupe at corr 0.999
+top members: x_gb__gb_bag5 0.95151, x_ga__gb_s0 0.95137, x_gb__gbc_bag3 0.95126, x_gb__gbn_bag5_w512 0.95122, x_gb__gb_ohk 0.95119, x_gb__gbe_bag3 0.95115, x_gb__gbr_bag3 0.95107, x_st__v6_gb_lgb 0.95094
+C=0.003   members=134  nested CV 0.95199  folds [0.95129, 0.95235, 0.95676, 0.95244, 0.9474]
+C=0.01    members=134  nested CV 0.95225  folds [0.9516, 0.95237, 0.95696, 0.95254, 0.94792]
+C=0.03    members=134  nested CV 0.95232  folds [0.95173, 0.95225, 0.95702, 0.9525, 0.94814]
+C=0.1     members=134  nested CV 0.95232  folds [0.95175, 0.9521, 0.95704, 0.95245, 0.94825]
+C=1       members=134  nested CV 0.95230  folds [0.95171, 0.95192, 0.95708, 0.95236, 0.94834]
+largest meta weights:
+ext_gpt2_masaya                       1.081
+x_st__v6_gb_lgb                       0.599
+x_st__v5_glm                         -0.532
+x_st__v6_gb_xgb                       0.528
+x_gb__lgb_diglead_l2                 -0.489
+x_ac__xgboost_tuned_41998f           -0.409
+x_gb__gb_bag5                         0.368
+x_ac__realmlp_888d3d                 -0.358
+x_gb__lgb_diglead_l3                  0.349
+x_st__tabpfn_100k                     0.342
+x_gb__realmlp_te                      0.297
+x_md__own_full_lgb_raw                0.291
+xgb_te_d2                             0.273
+x_st__v4_lgb_tuned                    0.267
+x_ac__joint_glm,_full_refit_29b838   -0.264
+[saved] pool_all: CV AUC 0.95232  folds [0.95175, 0.9521, 0.95704, 0.95245, 0.94825]
+done in 14.6 min

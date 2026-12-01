@@ -1,0 +1,11 @@
+  fold 0 AUC 0.94853  iters [3451]  n_feat 191
+[time] cat_te_d3 fold 0: 1908.4s
+  fold 1 AUC 0.95039  iters [2644]  n_feat 191
+[time] cat_te_d3 fold 1: 2177.0s
+  fold 2 AUC 0.95536  iters [1981]  n_feat 191
+[time] cat_te_d3 fold 2: 1199.8s
+  fold 3 AUC 0.94925  iters [3276]  n_feat 191
+[time] cat_te_d3 fold 3: 1634.8s
+  fold 4 AUC 0.94398  iters [2876]  n_feat 191
+[time] cat_te_d3 fold 4: 1513.3s
+[saved] cat_te_d3: CV AUC 0.94942  folds [0.94853, 0.95039, 0.95536, 0.94925, 0.94398]

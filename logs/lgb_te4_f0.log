@@ -1,0 +1,3 @@
+  fold 0 AUC 0.94949  iters [2050]  n_feat 191
+[time] lgb_te4 fold 0: 110.0s
+partial run, AUC on folds [0]: 0.94949 (not saved)

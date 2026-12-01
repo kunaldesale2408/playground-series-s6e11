@@ -1,0 +1,15 @@
+{
+  "id": "kunaldesale2408/s6e11-gpt-2-target-last",
+  "title": "S6E11 GPT-2 Target-Last",
+  "code_file": "gpt2_target_last.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": ["playground-series-s6e11"],
+  "kernel_sources": [],
+  "model_sources": []
+}

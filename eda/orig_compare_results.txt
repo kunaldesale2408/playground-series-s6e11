@@ -1,0 +1,84 @@
+orig shape (20000, 26) orig fraud rate 0.01695 train fraud rate 0.016699525687182123
+orig nulls 0
+train rows identical to an original row: 0
+test rows identical to an original row: 0
+                        feat  nuniq_og  nuniq_tr  auc_og  auc_tr
+         merchant_risk_score       940       950  0.7126  0.7489
+              velocity_score       634       666  0.6931  0.7108
+             cvv_retry_count         4         4  0.7011  0.7081
+                 auth_method         5         5  0.6341  0.6866
+             is_new_merchant         2         2  0.6245  0.6422
+           merchant_category        12        12  0.6397  0.6390
+                customer_age        64        64  0.5439  0.6247
+          txn_count_last_24h        13        12  0.6203  0.6203
+         ip_country_mismatch         2         2  0.6069  0.5730
+        hours_since_last_txn      3296      3633  0.5822  0.5682
+      is_foreign_transaction         2         2  0.5780  0.5574
+                    used_vpn         2         2  0.5708  0.5502
+                  amount_usd     12782     13387  0.5393  0.5448
+   billing_shipping_mismatch         2         2  0.5798  0.5446
+              prior_disputes         5         5  0.5330  0.5322
+is_ai_generated_scam_attempt         2         2  0.5415  0.5136
+                   card_type         5         5  0.5314  0.5119
+                     channel         5         5  0.5373  0.5112
+                 device_type         8         8  0.5356  0.5087
+                 day_of_week         7         7  0.5134  0.5081
+         account_balance_usd     19629     43317  0.5157  0.5063
+       distance_from_home_km      6121      4365  0.5062  0.5039
+             card_age_months        52        49  0.5264  0.5019
+            time_of_day_hour        24        24  0.5687  0.5002
+
+fraction of train values absent from original value set:
+  amount_usd: 0.0264
+  hours_since_last_txn: 0.0044
+  txn_count_last_24h: 0.0000
+  distance_from_home_km: 0.0046
+  card_age_months: 0.0000
+  customer_age: 0.0000
+  account_balance_usd: 0.1517
+  cvv_retry_count: 0.0000
+  velocity_score: 0.0003
+  time_of_day_hour: 0.0000
+  day_of_week: 0.0000
+  merchant_risk_score: 0.0001
+  prior_disputes: 0.0000
+  merchant_category: 0.0000
+  card_type: 0.0000
+  auth_method: 0.0000
+  channel: 0.0000
+  device_type: 0.0000
+  is_foreign_transaction: 0.0000
+  is_new_merchant: 0.0000
+  used_vpn: 0.0000
+  ip_country_mismatch: 0.0000
+  billing_shipping_mismatch: 0.0000
+  is_ai_generated_scam_attempt: 0.0000
+
+AUC of orig-only model on synthetic train: 0.9195106342144991
+LGBM 5-fold CV AUC (append original=False): 0.94587  iters=[285, 265, 334, 364, 240]
+gain importance (last fold):
+ cvv_retry_count                 0.2115
+merchant_risk_score             0.1857
+velocity_score                  0.1216
+auth_method                     0.0931
+is_new_merchant                 0.0759
+ip_country_mismatch             0.0542
+customer_age                    0.0501
+billing_shipping_mismatch       0.0377
+is_foreign_transaction          0.0341
+used_vpn                        0.0276
+hours_since_last_txn            0.0159
+amount_usd                      0.0149
+is_ai_generated_scam_attempt    0.0140
+merchant_category               0.0121
+account_balance_usd             0.0114
+distance_from_home_km           0.0109
+card_age_months                 0.0068
+txn_count_last_24h              0.0054
+prior_disputes                  0.0054
+time_of_day_hour                0.0042
+day_of_week                     0.0031
+device_type                     0.0019
+channel                         0.0019
+card_type                       0.0005
+LGBM 5-fold CV AUC (append original=True): 0.94576  iters=[440, 310, 244, 387, 353]

@@ -1,0 +1,22 @@
+loaded 163 members in 211s
+162 members with CV >= 0.94; 131 after dedupe at corr 0.999
+top members: x_gb__gb_bag5 0.95151, x_ga__gb_s0 0.95137, x_gb__gbc_bag3 0.95126, x_gb__gbn_bag5_w512 0.95122, x_gb__gb_ohk 0.95119, x_gb__gbe_bag3 0.95115, x_gb__gbr_bag3 0.95107, x_md__nil_lgb_unified_96key_bag 0.95076
+C=0.03    members=131  nested CV 0.95211  folds [0.95135, 0.95231, 0.95673, 0.95231, 0.94792]
+largest meta weights:
+ext_gpt2_masaya                                                        1.022
+x_ac__realmlp_888d3d                                                  -0.312
+x_gb__lgb_diglead_l2                                                  -0.301
+x_gb__gb_bag5                                                          0.301
+x_st__tabpfn_100k                                                      0.257
+x_st__raw_lgb                                                          0.249
+x_qy__digit_cnn_bag3                                                   0.246
+x_ac__xgboost_tuned_41998f                                            -0.236
+x_gb__gb_ohk                                                           0.232
+xgb_te_d2                                                              0.228
+x_ac__xgboost_depth_2_boosted_from_the_joint_glm,_full_refit_001072    0.225
+x_st__v4_lgb_tuned                                                     0.214
+x_gb__realmlp_te                                                       0.195
+x_ga__gb_s0                                                            0.192
+lgb_glmoff4                                                            0.190
+[saved] pool_nov6: CV AUC 0.95211  folds [0.95135, 0.95231, 0.95673, 0.95231, 0.94792]
+done in 6.5 min
